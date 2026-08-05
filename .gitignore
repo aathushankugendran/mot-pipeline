@@ -4,3 +4,8 @@ output_final.mp4
 test_clip.mp4
 __pycache__/
 *.pyc
+
+# backend runtime artifacts
+backend/ariadne_jobs/
+backend/__pycache__/
+**/__pycache__/
